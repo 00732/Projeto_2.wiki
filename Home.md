@@ -1,0 +1,1 @@
+A imagem que vai ser testada tem que ser inserida fora da pasta data.
